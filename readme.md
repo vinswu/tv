@@ -32,6 +32,8 @@
 我的电视·〇 https://github.com/lizongying/my-tv-0  
 电视直播 https://github.com/mytv-android/mytv-android  
 HTV https://github.com/HTWMedia/HTV  
+极简TV https://github.com/aiyakuaile/easy_tv_live  
+柠檬直播 https://github.com/jia070310/lemonTV  
 
 我的电视（MyTV） https://github.com/lizongying/my-tv （一种新的免费看电视直播的解决方案的开拓者，已失效）  
 OurTV（我们的电视） https://github.com/andandroidor/ourtv 或 https://ourtv.lanzoub.com/s/ourtv  （已删库）  
@@ -54,7 +56,7 @@ DongYuTvWeb（我的电视） https://app.jdynb.xyz/ 或 https://github.com/Yu20
 羽禾直播（与星火电视同包名）  
 ……  
 
-## 直播壳子[+](https://github.com/vinswu/vinswu.github.io/blob/main/live/readme.md#直播源 "直播源分享")
+## 直播壳子
 
 Stream Player https://player.hicairo.com/  
 TiviMate https://tivimate.com/  支持M3U格式  
@@ -76,7 +78,7 @@ DIYP影音 https://www.right.com.cn/forum/thread-8280295-1-1.html 支持TXT格�
 一起看 https://yqk.app  
 瓜子影视 https://gzys.app
 
-## 点播壳子[+](https://github.com/vinswu/vinswu.github.io/tree/main/tvbox#在线接口 "点播资源接口分享")
+## 点播壳子
 
 TVBox https://github.com/o0HalfLife0o/TVBoxOSC   
 影视仓 https://pd.qq.com/s/7l50fk7is 网盘 [UC](https://drive.uc.cn/s/b437317346a14) [夸克](https://pan.quark.cn/s/61d324167c07)  
