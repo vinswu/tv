@@ -12,16 +12,25 @@
 [乐看家桌面](https://www.lekanjia.com/)  
 [酷看桌面](https://ikukan.cn/)  
 [小推桌面](https://xtzm.tvpusher.com/)  与"超级桌面"同包名  
+
+[Clean Your TV](https://github.com/Gathin23/cleanyourtv)  
+[Aerial](https://github.com/pengchujin/aerial-tv)  
+[One](https://github.com/MrJelly/OneTV/releases)  
 [萌新桌面](https://gitee.com/kevinzgai/menxinapk)  
 
 ## 应用安装助手
+
 [欢视助手](https://zhushou.huan.tv/)  
 [野草助手](https://www.yecao.net/)  
+
 [应用管家](https://pd.qq.com/s/fvauombf8?b=9)  
+[PushTV](https://github.com/ZhhHugoChang/PushTV)  
+
 [甲壳虫ADB助手（Android手机用）](https://github.com/didjdk/adbhelper)  
 [开心电视助手（Windows电脑用）](https://www.kaixindianshi.com/)  
 
 ## 电视直播
+
 小薇直播 http://www.xiaoweizhibo.net/ 或 http://xwzbapp.com/ （老牌）  
 超秒直播 http://www.supertvbus.com/ （与小薇直播同源）  
 海王直播 http://www.seakingtv.com/ （与小薇直播同源）  
@@ -80,7 +89,8 @@ DIYP影音 https://www.right.com.cn/forum/thread-8280295-1-1.html 支持TXT格�
 
 ## 点播壳子
 
-TVBox https://github.com/o0HalfLife0o/TVBoxOSC   
+TVBox https://github.com/o0HalfLife0o/TVBoxOSC  
+TVBox(Jun) https://github.com/q215613905/TVBoxOSCRelease  
 影视仓 https://pd.qq.com/s/7l50fk7is 网盘 [UC](https://drive.uc.cn/s/b437317346a14) [夸克](https://pan.quark.cn/s/61d324167c07)  
 影视(Fongmi) https://github.com/FongMi/Release/tree/fongmi  
 OK影视 https://github.com/FongMi/Release/tree/okjack 或 https://t.me/okdespace  网盘 [迅雷](https://pan.xunlei.com/s/VOdNIFrnI0RLf8qAs3b5BGUCA1?pwd=ir74)  [夸克](https://pan.quark.cn/s/cb0ee2b9ac64)    [UC](https://drive.uc.cn/s/e7b5fd4698704)  
@@ -104,6 +114,7 @@ OK影视 https://github.com/FongMi/Release/tree/okjack 或 https://t.me/okdespac
 [VidHub](https://zh.okaapps.com/product/1659622164) 可登录百度网盘、阿里云盘、115网盘等  
 
 ## 输入法+语音
+
 [小盒精灵（TVRemoteIME）](https://github.com/lambdalang/TVRemoteIME)  
 [悟空跨屏输入法](https://www.wukongtv.com/)  
 搜狗输入法TV版 海信提取版  
@@ -112,6 +123,7 @@ OK影视 https://github.com/FongMi/Release/tree/okjack 或 https://t.me/okdespac
 夏杰语音 [github](https://github.com/SHARJECK/AISharjeck) [gitee](https://gitee.com/sharjeck/AISharjeck)  
 
 ## 外链（按首字母排序）
+
 | [电视宝](https://www.itvapp.net/)
 | [分享迷](https://www.fenxm.com/tv)
 | [黑域基地](https://www.hybase.com/shouji/tv/)
