@@ -52,7 +52,7 @@ OurTV（我们的电视） https://github.com/andandroidor/ourtv 或 https://our
 电视浏览器 https://github.com/Eanya-Tonic/CCTV_Viewer （另一种新的免费看电视直播的解决方案）  
 WebView 电视 https://github.com/hxh19950701/WebViewTvLive 网盘 [城通](https://url08.ctfile.com/d/62089408-63807715-92b755?p=5845&sessionid=)  
 TV Auto https://github.com/ymlyyy/TVAuto  
-DongYuTvWeb（我的电视） https://app.jdynb.xyz/ 或 https://github.com/Yu2002s/DongYuTVWeb 或 https://gitee.com/jdy2002/DongYuTvWeb  
+DongYuTvWeb（我的电视） https://github.com/Yu2002s/DongYuTVWeb 或 https://gitee.com/jdy2002/DongYuTvWeb 或 https://app.jdynb.xyz/  
 
 系统组件：[Android System WebView](https://pan.baidu.com/s/1oDqTE7acEvSuRyWuTuUidA?pwd=1024)  
 原始包名：com.android.webview 或 com.google.android.webview ！注意区分！！！  
