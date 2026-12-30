@@ -68,6 +68,10 @@ OK影视 OKjack 接口
 
     http://我不是.摸鱼儿.top
 
+潇洒 接口
+
+    https://space.四次元.com
+
 菜妮丝 接口
 
     https://tv.菜妮丝.top
