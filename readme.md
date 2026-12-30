@@ -58,8 +58,10 @@ DongYuTvWeb（我的电视） https://github.com/Yu2002s/DongYuTVWeb 或 https:/
 
 系统组件：[Android System WebView](https://pan.baidu.com/s/1oDqTE7acEvSuRyWuTuUidA?pwd=1024)  
 原始包名：com.android.webview 或 com.google.android.webview ！注意区分！！！  
-安卓5支持的最高版本是：95.0.4638.xx  
-安卓6支持的最高版本是：106.0.5249.xx  
+安卓5支持的最高正式版本是：95.0.4638.xx  
+安卓6支持的最高正式版本是：106.0.5249.xx  
+安卓7支持的最高正式版本是：119.0.6045.xx  
+安卓8、9支持的最高正式版本是：138.0.7204.xx  
 
 **未找到官网（或发布站）的其他软件：**  
 千寻直播  
