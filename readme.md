@@ -40,6 +40,7 @@
 直播电视 https://github.com/vbskycn/iptv 或 https://izbds.com/  
 我的电视·〇 https://github.com/lizongying/my-tv-0  
 极简直播 https://github.com/qxsraiy/sutvlite  
+超级直播（阿里TV） https://github.com/mycjzb/com.hd.zhibo 或 https://zjjtv.net  
 
 小飞电视 https://y977.com/tv/ （天光云影壳+直播源）  
 电视直播 https://github.com/mytv-android/mytv-android  
@@ -49,7 +50,6 @@ HTV https://github.com/HTWMedia/HTV
 我的电视（MyTV） https://github.com/lizongying/my-tv （一种新的免费看电视直播的解决方案的开拓者，已失效）  
 OurTV（我们的电视） https://github.com/andandroidor/ourtv 或 https://ourtv.lanzoub.com/s/ourtv  （已删库）  
 网页电视（nativeWasmTv） https://github.com/buhanzhe/NativeWasmTv  
-超级直播（阿里TV） https://github.com/mycjzb/com.hd.zhibo 或 https://zjjtv.net  
 
 电视浏览器 https://github.com/Eanya-Tonic/CCTV_Viewer （另一种新的免费看电视直播的解决方案）  
 WebView 电视 https://github.com/hxh19950701/WebViewTvLive 网盘 [城通](https://url08.ctfile.com/d/62089408-63807715-92b755?p=5845&sessionid=)  
