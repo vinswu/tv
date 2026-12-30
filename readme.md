@@ -39,10 +39,12 @@
 凤凰秀TV https://m.fengshows.com/  （正）  
 直播电视 https://github.com/vbskycn/iptv 或 https://izbds.com/  
 我的电视·〇 https://github.com/lizongying/my-tv-0  
+极简直播 https://github.com/qxsraiy/sutvlite  
+
 电视直播 https://github.com/mytv-android/mytv-android  
 HTV https://github.com/HTWMedia/HTV  
-极简TV https://github.com/aiyakuaile/easy_tv_live  
 柠檬直播 https://github.com/jia070310/lemonTV  
+极简TV https://github.com/aiyakuaile/easy_tv_live  
 
 我的电视（MyTV） https://github.com/lizongying/my-tv （一种新的免费看电视直播的解决方案的开拓者，已失效）  
 OurTV（我们的电视） https://github.com/andandroidor/ourtv 或 https://ourtv.lanzoub.com/s/ourtv  （已删库）  
