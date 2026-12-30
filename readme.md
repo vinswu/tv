@@ -41,6 +41,7 @@
 我的电视·〇 https://github.com/lizongying/my-tv-0  
 极简直播 https://github.com/qxsraiy/sutvlite  
 
+小飞电视 https://y977.com/tv/（天光云影壳+直播源）  
 电视直播 https://github.com/mytv-android/mytv-android  
 HTV https://github.com/HTWMedia/HTV  
 柠檬直播 https://github.com/jia070310/lemonTV  
