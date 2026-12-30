@@ -68,7 +68,7 @@ DongYuTvWeb（我的电视） https://github.com/Yu2002s/DongYuTVWeb 或 https:/
 羽禾直播（与星火电视同包名）  
 ……  
 
-## 直播壳子
+## 电视直播壳子
 
 Stream Player https://player.hicairo.com/  
 TiviMate https://tivimate.com/  支持M3U格式  
@@ -91,13 +91,14 @@ DIYP影音 https://www.right.com.cn/forum/thread-8280295-1-1.html 支持TXT格�
 一起看 https://yqk.app  
 瓜子影视 https://gzys.app
 
-## 点播壳子
+## 影视点播壳子（也可作为电视直播壳子用）
 
 TVBox https://github.com/o0HalfLife0o/TVBoxOSC  
 TVBox(Jun) https://github.com/q215613905/TVBoxOSCRelease  
-影视仓 https://pd.qq.com/s/7l50fk7is 网盘 [UC](https://drive.uc.cn/s/b437317346a14) [夸克](https://pan.quark.cn/s/61d324167c07)  
+影视仓 https://pd.qq.com/s/7l50fk7is 网盘 [UC](https://drive.uc.cn/s/b437317346a14) [夸克](https://pan.quark.cn/s/61d324167c07)（组织已散）  
+
 影视(Fongmi) https://github.com/FongMi/Release/tree/fongmi  
-OK影视 https://github.com/FongMi/Release/tree/okjack 或 https://t.me/okdespace  网盘 [迅雷](https://pan.xunlei.com/s/VOdNIFrnI0RLf8qAs3b5BGUCA1?pwd=ir74)  [夸克](https://pan.quark.cn/s/cb0ee2b9ac64)    [UC](https://drive.uc.cn/s/e7b5fd4698704)  
+OK影视 https://github.com/FongMi/Release/tree/okjack 或 https://t.me/okdespace  网盘 [迅雷](https://pan.xunlei.com/s/VOdNIFrnI0RLf8qAs3b5BGUCA1?pwd=ir74)  [夸克](https://pan.quark.cn/s/cb0ee2b9ac64)    [UC](https://drive.uc.cn/s/e7b5fd4698704)（组织已散）  
 
 ## 网盘云播
 
