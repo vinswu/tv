@@ -76,6 +76,7 @@ Stream Player https://player.hicairo.com/
 TiviMate https://tivimate.com/  支持M3U格式  
 天光云影 https://github.com/yaoxieyoulei/mytv-android 或 https://t.me/mytv_android_release 支持M3U格式  
 云影空蒙 https://t.me/YYKM_release 同“天光云影”  
+VsTV https://github.com/vesaaa/vstv  
 DIYP影音 https://www.right.com.cn/forum/thread-8280295-1-1.html 支持TXT格式  
 派大星直播 https://pd.qq.com/s/7l50fk7is  支持TXT格式  
 极致 https://t.me/jizhi00
